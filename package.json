@@ -1,0 +1,28 @@
+{
+  "name": "pi-work-all-day",
+  "version": "1.0.0",
+  "description": "WORK ALL DAY mode for the pi coding agent — set a work duration and the agent keeps iterating until the deadline. Persistent rules, guidance prompts, auto-compaction on HTTP 413, live countdown and fiery visuals.",
+  "keywords": [
+    "pi-package"
+  ],
+  "license": "MIT",
+  "author": "Animnia",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Animnia/pi-work-all-day.git"
+  },
+  "homepage": "https://github.com/Animnia/pi-work-all-day",
+  "files": [
+    "extensions"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  }
+}
